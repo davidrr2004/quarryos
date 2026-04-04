@@ -4,6 +4,8 @@ import uuid
 from datetime import datetime
 from app.models.base import Base
 
+import utils.transport
+import utils.session
 class Worker(Base):
     __tablename__ = "workers"
 
